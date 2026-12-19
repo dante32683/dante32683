@@ -1,14 +1,18 @@
 # Dante Martin
 
-Computer engineering student at Santa Rosa Junior College working on engineering systems, software, and automation.
+Computer engineering student at Santa Rosa Junior College, transferring in Fall 2027. I'm most interested in digital hardware and processor design.
 
-## Current focus
+## Projects
 
-**SRJC Baja SAE** - Engineering Integration Specialist. I drew the car's power and safety schematics in KiCad, co-drew the data-acquisition sheet, and ran the first bench checks on the RaceCapture data logger. I also designed and maintain the team's Canvas workspace and built [srjcsaeclub.org](https://srjcsaeclub.org).
+- [SRJC Class Planner](https://classes.dante-martin.com) - class search and schedule planner for SRJC students, live since November 2026
+- [6x6x6 tic-tac-toe proof](https://github.com/dante32683/6x6x6-tic-tac-toe) - computer-assisted proof that the game is a draw
+- [PowerToys Command Palette extensions](https://github.com/dante32683/cmdpal-extension-suite) - Windows controls, screenshot search, and local AI tools
+- [AHK Scripting](https://github.com/dante32683/ahk-scripting) - the Windows shortcut toolkit I used every day until September 2026
 
-## Selected work
+I use AI coding agents for most of the code in these projects.
 
-- [SRJC Baja SAE website](https://github.com/SRJC-Baja-SAE/srjc-baja-website) - public team website
-- [dante-martin.com](https://dante-martin.com) - engineering and software portfolio
-- [PowerToys Command Palette Extension Suite](https://github.com/dante32683/cmdpal-extension-suite) - Windows workflow, system, and local-AI extensions
-- [AHK Scripting](https://github.com/dante32683/ahk-scripting) - daily-use Windows automation toolkit
+## Past team work
+
+SRJC Baja SAE, June to October 2026: I drew the car's power and safety schematics in KiCad, ran the first bench checks on the data logger, and built [srjcsaeclub.org](https://srjcsaeclub.org).
+
+More at [dante-martin.com](https://dante-martin.com).
