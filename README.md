@@ -4,7 +4,6 @@ Computer engineering student at Santa Rosa Junior College, transferring in Fall 
 
 ## Projects
 
-- [Not Enough Chunks](https://github.com/dante32683/not-enough-chunks) - Level of Detail rendering mod for Minecraft, made for Vulkan
 - [SRJC Class Planner](https://classes.dante-martin.com) - class search and schedule planner for SRJC students, live since November 2026
 - [6x6x6 tic-tac-toe proof](https://github.com/dante32683/6x6x6-tic-tac-toe) - computer-assisted proof that the game is a draw
 - [PowerToys Command Palette extensions](https://github.com/dante32683/cmdpal-extension-suite) - Windows controls and screenshot search
