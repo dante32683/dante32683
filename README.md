@@ -4,12 +4,11 @@ Computer engineering student at Santa Rosa Junior College, transferring in Fall 
 
 ## Projects
 
+- [Not Enough Chunks](https://github.com/dante32683/not-enough-chunks) - Level of Detail rendering mod for Minecraft, made for Vulkan
 - [SRJC Class Planner](https://classes.dante-martin.com) - class search and schedule planner for SRJC students, live since November 2026
 - [6x6x6 tic-tac-toe proof](https://github.com/dante32683/6x6x6-tic-tac-toe) - computer-assisted proof that the game is a draw
-- [PowerToys Command Palette extensions](https://github.com/dante32683/cmdpal-extension-suite) - Windows controls, screenshot search, and local AI tools
+- [PowerToys Command Palette extensions](https://github.com/dante32683/cmdpal-extension-suite) - Windows controls and screenshot search
 - [AHK Scripting](https://github.com/dante32683/ahk-scripting) - the Windows shortcut toolkit I used every day until September 2026
-
-I use AI coding agents for most of the code in these projects.
 
 ## Past team work
 
