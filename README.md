@@ -5,8 +5,8 @@ Computer engineering student at Santa Rosa Junior College, transferring in Fall 
 ## Projects
 
 - [SRJC Class Planner](https://classes.dante-martin.com) - class search and schedule planner for SRJC students, live since November 2026
+- [Windowsill](https://github.com/dante32683/windowsill) - six small Windows 11 apps, including file search, clipboard history, and screenshots, in beta since December 2026
 - [6x6x6 tic-tac-toe proof](https://github.com/dante32683/6x6x6-tic-tac-toe) - computer-assisted proof that the game is a draw
-- [PowerToys Command Palette extensions](https://github.com/dante32683/cmdpal-extension-suite) - Windows controls and screenshot search
 - [AHK Scripting](https://github.com/dante32683/ahk-scripting) - the Windows shortcut toolkit I used every day until September 2026
 
 ## Past team work
